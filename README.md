@@ -2,7 +2,7 @@
 
 [2026 Bittensor Global Hackathon](https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon) · Build a Subnet candidate. Offline prototype. All sensor observations are synthetic. The separately archived [public network quote](testnet-observation.json) is an anonymous read, not a deployment. An [optional Bittensor SDK bridge](SDK.md) uses synthetic records. No wallet, live testnet peers, NetUID, public deployment or rewards. See [judging and market summary](JUDGES.md).
 
-[Open the interactive demo](https://thankcoom.github.io/fieldcheck-subnet/) · [Compare simulated miners](https://thankcoom.github.io/fieldcheck-subnet/league.html)
+[Watch the 61-second walkthrough (MP4, English captions, silent)](https://thankcoom.github.io/fieldcheck-subnet/demo.mp4) · [Open the interactive demo](https://thankcoom.github.io/fieldcheck-subnet/) · [Compare simulated miners](https://thankcoom.github.io/fieldcheck-subnet/league.html)
 
 ## Try it
 
