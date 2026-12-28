@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FieldCheck | Sensor quality lab</title>
+<style>body{max-width:1100px;background:#eef3ee;color:#133530;font:16px/1.48 system-ui;margin:32px auto;padding:0 4%}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px}
+article{background:white;padding:22px;border-radius:14px}h1{font:clamp(32px,5vw,60px) Georgia;margin:20px 0 8px}
+article:last-child{background:#133530;color:white}h2{font:48px Georgia;margin:10px 0}article p{display:flex;justify-content:space-between;margin:8px 0}
+meter{width:44%;margin:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;background:white}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #ddd}.miss{color:#902b0c;background:#ffe8dd;font-weight:bold}
+section{overflow:auto}label{display:inline-block;margin:24px 16px 14px 0}select{font:inherit}small{letter-spacing:1px}
+</style><small>FIELDCHECK &nbsp; / &nbsp; OFFLINE CHALLENGE &nbsp; / &nbsp; SYNTHETIC DATA</small>
+<p><a href="league.html" style="color:inherit">Inspect 30-round validator trials →</a></p><h1>Who caught the faulty readings?</h1>
+<p>Compare three simulated miners on identical temperature imports. Every defect type gets the same influence as clean records. Look for errors hidden by high raw accuracy.</p>
+<p>SUMMARY · local simulation · no network or rewards</p><main>CARD_LIST</main>
+<details open style="margin-top:20px"><summary><b>Stress test · shift the reference by +5 °C</b></summary><p>The paired sensor score falls to <strong>STRESS</strong> macro F1 on the same rows. A shared calibration error can make a good sensor look faulty. Keep the original values and escalate disagreements for review.</p></details>
+<label>Reference class <select id="filter"><option>all</option><option>clean</option><option>unit</option><option>scale</option><option>gap</option><option>conflict</option></select></label>
+<label><input id="errors" type="checkbox"> Show only disagreements</label><span id="count" role="status"></span>
+<section><table><thead><tr><th>Sample</th><th>Paired</th><th>Received</th><th>Truth</th><th>Always clean</th><th>Range check</th><th>Paired sensor</th></tr></thead>
+<tbody>ROW_LIST</tbody></table></section>
+<p>Truth is the injected class. Red cells show mismatches. A conflict needs a human review before changing the original measurement. Clean means within 2 °C of the reference. Unit flags Fahrenheit, scale flags a tenfold reading and gap flags missing data.</p>
+<script>const f=document.querySelector('#filter'),e=document.querySelector('#errors');function draw(){let n=0;for(const row of document.querySelectorAll('tbody tr')){row.hidden=(f.value!=='all'&&row.dataset.tag!==f.value)||(e.checked&&!row.querySelector('.miss'));if(!row.hidden)n++}document.querySelector('#count').textContent=n+' rows'}f.onchange=e.onchange=draw;draw()</script><footer style="margin:32px 0 12px;padding:20px 0;border-top:1px solid #a7baae;font-size:14px">
+<b>FieldCheck · Research prototype</b><p>Built with OpenAI Codex assistance. All sensor data and miner responses are synthetic. No live subnet has been deployed. No wallet or payment is needed.</p>
+<a style="color:inherit" href="README.md">Readme and tests</a> · <a style="color:inherit" href="JUDGES.md">Judge walkthrough</a> · <a style="color:inherit" href="LICENSE">MIT license</a>
+</footer></html>

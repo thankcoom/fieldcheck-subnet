@@ -1,0 +1,15 @@
+{
+  "network": "test",
+  "endpoint": "wss://test.finney.opentensor.ai:443",
+  "finalized_block": 8760386,
+  "registration_cost_rao": 1000000000,
+  "registration_cost_test_tao": "1.000000000",
+  "scope": "Subnet registration only. Excludes fees, peer registration and stake.",
+  "activation_delay_blocks": 0,
+  "network_rate_limit_blocks": 720,
+  "minimum_registration_rao": 1000000000,
+  "total_networks": 810,
+  "block_time_utc": "2026-12-28T14:41:00+00:00",
+  "read_at_utc": "2026-12-28T14:41:33.668558+00:00",
+  "sdk": "11.3.18"
+}

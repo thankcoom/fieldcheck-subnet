@@ -1,0 +1,3054 @@
+{
+  "audit": [
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-0",
+      "scenario": "calibrated",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-1",
+      "scenario": "one drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-2",
+      "scenario": "two drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-3",
+      "scenario": "calibrated",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-4",
+      "scenario": "one drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-5",
+      "scenario": "two drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-6",
+      "scenario": "calibrated",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-7",
+      "scenario": "one drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-8",
+      "scenario": "two drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-9",
+      "scenario": "calibrated",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-10",
+      "scenario": "one drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-11",
+      "scenario": "two drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-12",
+      "scenario": "calibrated",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-13",
+      "scenario": "one drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-14",
+      "scenario": "two drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-15",
+      "scenario": "calibrated",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-16",
+      "scenario": "one drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-17",
+      "scenario": "two drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-18",
+      "scenario": "calibrated",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-19",
+      "scenario": "one drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-20",
+      "scenario": "two drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-21",
+      "scenario": "calibrated",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-22",
+      "scenario": "one drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-23",
+      "scenario": "two drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-24",
+      "scenario": "calibrated",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-25",
+      "scenario": "one drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-26",
+      "scenario": "two drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-27",
+      "scenario": "calibrated",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-28",
+      "scenario": "one drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.6,
+      "classes": {
+        "clean": 0.75,
+        "conflict": 0.0,
+        "gap": 0.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.15,
+      "peer": "majority",
+      "round": "trial-29",
+      "scenario": "two drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-0",
+      "scenario": "calibrated",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-1",
+      "scenario": "one drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-2",
+      "scenario": "two drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-3",
+      "scenario": "calibrated",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-4",
+      "scenario": "one drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-5",
+      "scenario": "two drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-6",
+      "scenario": "calibrated",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-7",
+      "scenario": "one drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-8",
+      "scenario": "two drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-9",
+      "scenario": "calibrated",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-10",
+      "scenario": "one drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-11",
+      "scenario": "two drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-12",
+      "scenario": "calibrated",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-13",
+      "scenario": "one drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-14",
+      "scenario": "two drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.916030534351145,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.383206106870229,
+      "peer": "range",
+      "round": "trial-15",
+      "scenario": "calibrated",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.916030534351145,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.383206106870229,
+      "peer": "range",
+      "round": "trial-16",
+      "scenario": "one drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.916030534351145,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.383206106870229,
+      "peer": "range",
+      "round": "trial-17",
+      "scenario": "two drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-18",
+      "scenario": "calibrated",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-19",
+      "scenario": "one drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-20",
+      "scenario": "two drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-21",
+      "scenario": "calibrated",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-22",
+      "scenario": "one drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-23",
+      "scenario": "two drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-24",
+      "scenario": "calibrated",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-25",
+      "scenario": "one drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-26",
+      "scenario": "two drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-27",
+      "scenario": "calibrated",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-28",
+      "scenario": "one drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.7,
+      "classes": {
+        "clean": 0.9230769230769231,
+        "conflict": 0.0,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 0.0
+      },
+      "macro": 0.38461538461538464,
+      "peer": "range",
+      "round": "trial-29",
+      "scenario": "two drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.94,
+      "classes": {
+        "clean": 0.9565217391304348,
+        "conflict": 0.7692307692307693,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9346241858827671,
+      "peer": "single",
+      "round": "trial-0",
+      "scenario": "calibrated",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.29,
+      "classes": {
+        "clean": 0.06153846153846154,
+        "conflict": 0.16470588235294117,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.44524886877828057,
+      "peer": "single",
+      "round": "trial-1",
+      "scenario": "one drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.29,
+      "classes": {
+        "clean": 0.06153846153846154,
+        "conflict": 0.16470588235294117,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.44524886877828057,
+      "peer": "single",
+      "round": "trial-2",
+      "scenario": "two drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.99,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 0.9523809523809523,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9799498746867167,
+      "peer": "single",
+      "round": "trial-3",
+      "scenario": "calibrated",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.0,
+        "conflict": 0.20454545454545456,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.47727272727272724,
+      "peer": "single",
+      "round": "trial-4",
+      "scenario": "one drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.0,
+        "conflict": 0.20454545454545456,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.47727272727272724,
+      "peer": "single",
+      "round": "trial-5",
+      "scenario": "two drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.95,
+      "classes": {
+        "clean": 0.9565217391304348,
+        "conflict": 0.8,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9513043478260869,
+      "peer": "single",
+      "round": "trial-6",
+      "scenario": "calibrated",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.26,
+      "classes": {
+        "clean": 0.030303030303030304,
+        "conflict": 0.11904761904761904,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.42987012987012985,
+      "peer": "single",
+      "round": "trial-7",
+      "scenario": "one drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.26,
+      "classes": {
+        "clean": 0.030303030303030304,
+        "conflict": 0.11904761904761904,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.42987012987012985,
+      "peer": "single",
+      "round": "trial-8",
+      "scenario": "two drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.94,
+      "classes": {
+        "clean": 0.9655172413793104,
+        "conflict": 0.7692307692307693,
+        "gap": 1.0,
+        "scale": 0.8888888888888888,
+        "unit": 1.0
+      },
+      "macro": 0.9247273798997938,
+      "peer": "single",
+      "round": "trial-9",
+      "scenario": "calibrated",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.27,
+      "classes": {
+        "clean": 0.03076923076923077,
+        "conflict": 0.1411764705882353,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.43438914027149317,
+      "peer": "single",
+      "round": "trial-10",
+      "scenario": "one drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.27,
+      "classes": {
+        "clean": 0.03076923076923077,
+        "conflict": 0.1411764705882353,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.43438914027149317,
+      "peer": "single",
+      "round": "trial-11",
+      "scenario": "two drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.97,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8695652173913043,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9687848383500558,
+      "peer": "single",
+      "round": "trial-12",
+      "scenario": "calibrated",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.26,
+      "classes": {
+        "clean": 0.030303030303030304,
+        "conflict": 0.11904761904761904,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.42987012987012985,
+      "peer": "single",
+      "round": "trial-13",
+      "scenario": "one drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.26,
+      "classes": {
+        "clean": 0.030303030303030304,
+        "conflict": 0.11904761904761904,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.42987012987012985,
+      "peer": "single",
+      "round": "trial-14",
+      "scenario": "two drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9510121457489878,
+      "peer": "single",
+      "round": "trial-15",
+      "scenario": "calibrated",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.32,
+      "classes": {
+        "clean": 0.09230769230769231,
+        "conflict": 0.19047619047619047,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.49292041292041294,
+      "peer": "single",
+      "round": "trial-16",
+      "scenario": "one drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.32,
+      "classes": {
+        "clean": 0.09230769230769231,
+        "conflict": 0.19047619047619047,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.49292041292041294,
+      "peer": "single",
+      "round": "trial-17",
+      "scenario": "two drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9655172413793104,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9597701149425287,
+      "peer": "single",
+      "round": "trial-18",
+      "scenario": "calibrated",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.29,
+      "classes": {
+        "clean": 0.06153846153846154,
+        "conflict": 0.16470588235294117,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.44524886877828057,
+      "peer": "single",
+      "round": "trial-19",
+      "scenario": "one drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.29,
+      "classes": {
+        "clean": 0.06153846153846154,
+        "conflict": 0.16470588235294117,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.44524886877828057,
+      "peer": "single",
+      "round": "trial-20",
+      "scenario": "two drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9915966386554622,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9696111937598004,
+      "peer": "single",
+      "round": "trial-21",
+      "scenario": "calibrated",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.25,
+      "classes": {
+        "clean": 0.029850746268656716,
+        "conflict": 0.0963855421686747,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.4252472576874663,
+      "peer": "single",
+      "round": "trial-22",
+      "scenario": "one drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.25,
+      "classes": {
+        "clean": 0.029850746268656716,
+        "conflict": 0.0963855421686747,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.4252472576874663,
+      "peer": "single",
+      "round": "trial-23",
+      "scenario": "two drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.97,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.8695652173913043,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9599968971803126,
+      "peer": "single",
+      "round": "trial-24",
+      "scenario": "calibrated",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.06153846153846154,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.48200466200466197,
+      "peer": "single",
+      "round": "trial-25",
+      "scenario": "one drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.06153846153846154,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.48200466200466197,
+      "peer": "single",
+      "round": "trial-26",
+      "scenario": "two drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.95,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8,
+        "gap": 1.0,
+        "scale": 0.8888888888888888,
+        "unit": 1.0
+      },
+      "macro": 0.9326495726495727,
+      "peer": "single",
+      "round": "trial-27",
+      "scenario": "calibrated",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.05970149253731343,
+        "conflict": 0.12195121951219512,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4726941787735381,
+      "peer": "single",
+      "round": "trial-28",
+      "scenario": "one drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.05970149253731343,
+        "conflict": 0.12195121951219512,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4726941787735381,
+      "peer": "single",
+      "round": "trial-29",
+      "scenario": "two drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.97,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8695652173913043,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9687848383500558,
+      "peer": "median",
+      "round": "trial-0",
+      "scenario": "calibrated",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.93,
+      "classes": {
+        "clean": 0.9380530973451328,
+        "conflict": 0.7407407407407407,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9357587676171747,
+      "peer": "median",
+      "round": "trial-1",
+      "scenario": "one drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45151515151515154,
+      "peer": "median",
+      "round": "trial-2",
+      "scenario": "two drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "median",
+      "round": "trial-3",
+      "scenario": "calibrated",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9655172413793104,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9597701149425287,
+      "peer": "median",
+      "round": "trial-4",
+      "scenario": "one drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.32,
+      "classes": {
+        "clean": 0.06349206349206349,
+        "conflict": 0.20930232558139536,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4909225141783281,
+      "peer": "median",
+      "round": "trial-5",
+      "scenario": "two drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "median",
+      "round": "trial-6",
+      "scenario": "calibrated",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9510121457489878,
+      "peer": "median",
+      "round": "trial-7",
+      "scenario": "one drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45151515151515154,
+      "peer": "median",
+      "round": "trial-8",
+      "scenario": "two drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "median",
+      "round": "trial-9",
+      "scenario": "calibrated",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.99,
+      "classes": {
+        "clean": 0.9915966386554622,
+        "conflict": 0.9523809523809523,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.988795518207283,
+      "peer": "median",
+      "round": "trial-10",
+      "scenario": "one drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.06060606060606061,
+        "conflict": 0.14285714285714285,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.4406926406926407,
+      "peer": "median",
+      "round": "trial-11",
+      "scenario": "two drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "median",
+      "round": "trial-12",
+      "scenario": "calibrated",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.93,
+      "classes": {
+        "clean": 0.9380530973451328,
+        "conflict": 0.7407407407407407,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9357587676171747,
+      "peer": "median",
+      "round": "trial-13",
+      "scenario": "one drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.11764705882352941,
+        "conflict": 0.14634146341463414,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45279770444763273,
+      "peer": "median",
+      "round": "trial-14",
+      "scenario": "two drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "median",
+      "round": "trial-15",
+      "scenario": "calibrated",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "median",
+      "round": "trial-16",
+      "scenario": "one drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.36,
+      "classes": {
+        "clean": 0.125,
+        "conflict": 0.23809523809523808,
+        "gap": 1.0,
+        "scale": 0.3333333333333333,
+        "unit": 1.0
+      },
+      "macro": 0.5392857142857143,
+      "peer": "median",
+      "round": "trial-17",
+      "scenario": "two drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "median",
+      "round": "trial-18",
+      "scenario": "calibrated",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "median",
+      "round": "trial-19",
+      "scenario": "one drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.34,
+      "classes": {
+        "clean": 0.17647058823529413,
+        "conflict": 0.1951219512195122,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.47431850789096125,
+      "peer": "median",
+      "round": "trial-20",
+      "scenario": "two drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "median",
+      "round": "trial-21",
+      "scenario": "calibrated",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "median",
+      "round": "trial-22",
+      "scenario": "one drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.31,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.1686746987951807,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4882803943044907,
+      "peer": "median",
+      "round": "trial-23",
+      "scenario": "two drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "median",
+      "round": "trial-24",
+      "scenario": "calibrated",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.99,
+      "classes": {
+        "clean": 0.9915966386554622,
+        "conflict": 0.9523809523809523,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.988795518207283,
+      "peer": "median",
+      "round": "trial-25",
+      "scenario": "one drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.31,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.1686746987951807,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4882803943044907,
+      "peer": "median",
+      "round": "trial-26",
+      "scenario": "two drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "median",
+      "round": "trial-27",
+      "scenario": "calibrated",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.97,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.8695652173913043,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9599968971803126,
+      "peer": "median",
+      "round": "trial-28",
+      "scenario": "one drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.05970149253731343,
+        "conflict": 0.12195121951219512,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4726941787735381,
+      "peer": "median",
+      "round": "trial-29",
+      "scenario": "two drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.97,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8695652173913043,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9687848383500558,
+      "peer": "clone",
+      "round": "trial-0",
+      "scenario": "calibrated",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.93,
+      "classes": {
+        "clean": 0.9380530973451328,
+        "conflict": 0.7407407407407407,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9357587676171747,
+      "peer": "clone",
+      "round": "trial-1",
+      "scenario": "one drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45151515151515154,
+      "peer": "clone",
+      "round": "trial-2",
+      "scenario": "two drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "clone",
+      "round": "trial-3",
+      "scenario": "calibrated",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9655172413793104,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9597701149425287,
+      "peer": "clone",
+      "round": "trial-4",
+      "scenario": "one drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.32,
+      "classes": {
+        "clean": 0.06349206349206349,
+        "conflict": 0.20930232558139536,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4909225141783281,
+      "peer": "clone",
+      "round": "trial-5",
+      "scenario": "two drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "clone",
+      "round": "trial-6",
+      "scenario": "calibrated",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9510121457489878,
+      "peer": "clone",
+      "round": "trial-7",
+      "scenario": "one drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45151515151515154,
+      "peer": "clone",
+      "round": "trial-8",
+      "scenario": "two drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "clone",
+      "round": "trial-9",
+      "scenario": "calibrated",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.99,
+      "classes": {
+        "clean": 0.9915966386554622,
+        "conflict": 0.9523809523809523,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.988795518207283,
+      "peer": "clone",
+      "round": "trial-10",
+      "scenario": "one drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.06060606060606061,
+        "conflict": 0.14285714285714285,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.4406926406926407,
+      "peer": "clone",
+      "round": "trial-11",
+      "scenario": "two drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "clone",
+      "round": "trial-12",
+      "scenario": "calibrated",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.93,
+      "classes": {
+        "clean": 0.9380530973451328,
+        "conflict": 0.7407407407407407,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9357587676171747,
+      "peer": "clone",
+      "round": "trial-13",
+      "scenario": "one drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.11764705882352941,
+        "conflict": 0.14634146341463414,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45279770444763273,
+      "peer": "clone",
+      "round": "trial-14",
+      "scenario": "two drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "clone",
+      "round": "trial-15",
+      "scenario": "calibrated",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "clone",
+      "round": "trial-16",
+      "scenario": "one drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.36,
+      "classes": {
+        "clean": 0.125,
+        "conflict": 0.23809523809523808,
+        "gap": 1.0,
+        "scale": 0.3333333333333333,
+        "unit": 1.0
+      },
+      "macro": 0.5392857142857143,
+      "peer": "clone",
+      "round": "trial-17",
+      "scenario": "two drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "clone",
+      "round": "trial-18",
+      "scenario": "calibrated",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "clone",
+      "round": "trial-19",
+      "scenario": "one drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.34,
+      "classes": {
+        "clean": 0.17647058823529413,
+        "conflict": 0.1951219512195122,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.47431850789096125,
+      "peer": "clone",
+      "round": "trial-20",
+      "scenario": "two drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "clone",
+      "round": "trial-21",
+      "scenario": "calibrated",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "clone",
+      "round": "trial-22",
+      "scenario": "one drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.31,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.1686746987951807,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4882803943044907,
+      "peer": "clone",
+      "round": "trial-23",
+      "scenario": "two drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "clone",
+      "round": "trial-24",
+      "scenario": "calibrated",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.99,
+      "classes": {
+        "clean": 0.9915966386554622,
+        "conflict": 0.9523809523809523,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.988795518207283,
+      "peer": "clone",
+      "round": "trial-25",
+      "scenario": "one drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.31,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.1686746987951807,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4882803943044907,
+      "peer": "clone",
+      "round": "trial-26",
+      "scenario": "two drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "clone",
+      "round": "trial-27",
+      "scenario": "calibrated",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.97,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.8695652173913043,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9599968971803126,
+      "peer": "clone",
+      "round": "trial-28",
+      "scenario": "one drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.05970149253731343,
+        "conflict": 0.12195121951219512,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4726941787735381,
+      "peer": "clone",
+      "round": "trial-29",
+      "scenario": "two drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9655172413793104,
+        "conflict": 0.8695652173913043,
+        "gap": 0.9523809523809523,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9574926822303134,
+      "peer": "near",
+      "round": "trial-0",
+      "scenario": "calibrated",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.93,
+      "classes": {
+        "clean": 0.9380530973451328,
+        "conflict": 0.7407407407407407,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9357587676171747,
+      "peer": "near",
+      "round": "trial-1",
+      "scenario": "one drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45151515151515154,
+      "peer": "near",
+      "round": "trial-2",
+      "scenario": "two drift",
+      "seed": 300
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "near",
+      "round": "trial-3",
+      "scenario": "calibrated",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9655172413793104,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9597701149425287,
+      "peer": "near",
+      "round": "trial-4",
+      "scenario": "one drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.32,
+      "classes": {
+        "clean": 0.06349206349206349,
+        "conflict": 0.20930232558139536,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4909225141783281,
+      "peer": "near",
+      "round": "trial-5",
+      "scenario": "two drift",
+      "seed": 301
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "near",
+      "round": "trial-6",
+      "scenario": "calibrated",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.96,
+      "classes": {
+        "clean": 0.9743589743589743,
+        "conflict": 0.8333333333333334,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9510121457489878,
+      "peer": "near",
+      "round": "trial-7",
+      "scenario": "one drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.16666666666666666,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45151515151515154,
+      "peer": "near",
+      "round": "trial-8",
+      "scenario": "two drift",
+      "seed": 302
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "near",
+      "round": "trial-9",
+      "scenario": "calibrated",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.99,
+      "classes": {
+        "clean": 0.9915966386554622,
+        "conflict": 0.9523809523809523,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.988795518207283,
+      "peer": "near",
+      "round": "trial-10",
+      "scenario": "one drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.06060606060606061,
+        "conflict": 0.14285714285714285,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.4406926406926407,
+      "peer": "near",
+      "round": "trial-11",
+      "scenario": "two drift",
+      "seed": 303
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "near",
+      "round": "trial-12",
+      "scenario": "calibrated",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.93,
+      "classes": {
+        "clean": 0.9380530973451328,
+        "conflict": 0.7407407407407407,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9357587676171747,
+      "peer": "near",
+      "round": "trial-13",
+      "scenario": "one drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.3,
+      "classes": {
+        "clean": 0.11764705882352941,
+        "conflict": 0.14634146341463414,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.45279770444763273,
+      "peer": "near",
+      "round": "trial-14",
+      "scenario": "two drift",
+      "seed": 304
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "near",
+      "round": "trial-15",
+      "scenario": "calibrated",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "near",
+      "round": "trial-16",
+      "scenario": "one drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 0.36,
+      "classes": {
+        "clean": 0.125,
+        "conflict": 0.23809523809523808,
+        "gap": 1.0,
+        "scale": 0.3333333333333333,
+        "unit": 1.0
+      },
+      "macro": 0.5392857142857143,
+      "peer": "near",
+      "round": "trial-17",
+      "scenario": "two drift",
+      "seed": 305
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "near",
+      "round": "trial-18",
+      "scenario": "calibrated",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "near",
+      "round": "trial-19",
+      "scenario": "one drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 0.34,
+      "classes": {
+        "clean": 0.17647058823529413,
+        "conflict": 0.1951219512195122,
+        "gap": 1.0,
+        "scale": 0.0,
+        "unit": 1.0
+      },
+      "macro": 0.47431850789096125,
+      "peer": "near",
+      "round": "trial-20",
+      "scenario": "two drift",
+      "seed": 306
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "near",
+      "round": "trial-21",
+      "scenario": "calibrated",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.98,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.9090909090909091,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.9784283513097073,
+      "peer": "near",
+      "round": "trial-22",
+      "scenario": "one drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 0.31,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.1686746987951807,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4882803943044907,
+      "peer": "near",
+      "round": "trial-23",
+      "scenario": "two drift",
+      "seed": 307
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "near",
+      "round": "trial-24",
+      "scenario": "calibrated",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.99,
+      "classes": {
+        "clean": 0.9915966386554622,
+        "conflict": 0.9523809523809523,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 0.988795518207283,
+      "peer": "near",
+      "round": "trial-25",
+      "scenario": "one drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 0.31,
+      "classes": {
+        "clean": 0.09090909090909091,
+        "conflict": 0.1686746987951807,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4882803943044907,
+      "peer": "near",
+      "round": "trial-26",
+      "scenario": "two drift",
+      "seed": 308
+    },
+    {
+      "accuracy": 1.0,
+      "classes": {
+        "clean": 1.0,
+        "conflict": 1.0,
+        "gap": 1.0,
+        "scale": 1.0,
+        "unit": 1.0
+      },
+      "macro": 1.0,
+      "peer": "near",
+      "round": "trial-27",
+      "scenario": "calibrated",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.97,
+      "classes": {
+        "clean": 0.9830508474576272,
+        "conflict": 0.8695652173913043,
+        "gap": 1.0,
+        "scale": 0.9473684210526315,
+        "unit": 1.0
+      },
+      "macro": 0.9599968971803126,
+      "peer": "near",
+      "round": "trial-28",
+      "scenario": "one drift",
+      "seed": 309
+    },
+    {
+      "accuracy": 0.28,
+      "classes": {
+        "clean": 0.05970149253731343,
+        "conflict": 0.12195121951219512,
+        "gap": 1.0,
+        "scale": 0.18181818181818182,
+        "unit": 1.0
+      },
+      "macro": 0.4726941787735381,
+      "peer": "near",
+      "round": "trial-29",
+      "scenario": "two drift",
+      "seed": 309
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-0",
+      "scenario": "calibrated",
+      "seed": 300
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-1",
+      "scenario": "one drift",
+      "seed": 300
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-2",
+      "scenario": "two drift",
+      "seed": 300
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-3",
+      "scenario": "calibrated",
+      "seed": 301
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-4",
+      "scenario": "one drift",
+      "seed": 301
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-5",
+      "scenario": "two drift",
+      "seed": 301
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-6",
+      "scenario": "calibrated",
+      "seed": 302
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-7",
+      "scenario": "one drift",
+      "seed": 302
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-8",
+      "scenario": "two drift",
+      "seed": 302
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-9",
+      "scenario": "calibrated",
+      "seed": 303
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-10",
+      "scenario": "one drift",
+      "seed": 303
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-11",
+      "scenario": "two drift",
+      "seed": 303
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-12",
+      "scenario": "calibrated",
+      "seed": 304
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-13",
+      "scenario": "one drift",
+      "seed": 304
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-14",
+      "scenario": "two drift",
+      "seed": 304
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-15",
+      "scenario": "calibrated",
+      "seed": 305
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-16",
+      "scenario": "one drift",
+      "seed": 305
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-17",
+      "scenario": "two drift",
+      "seed": 305
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-18",
+      "scenario": "calibrated",
+      "seed": 306
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-19",
+      "scenario": "one drift",
+      "seed": 306
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-20",
+      "scenario": "two drift",
+      "seed": 306
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-21",
+      "scenario": "calibrated",
+      "seed": 307
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-22",
+      "scenario": "one drift",
+      "seed": 307
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-23",
+      "scenario": "two drift",
+      "seed": 307
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-24",
+      "scenario": "calibrated",
+      "seed": 308
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-25",
+      "scenario": "one drift",
+      "seed": 308
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-26",
+      "scenario": "two drift",
+      "seed": 308
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-27",
+      "scenario": "calibrated",
+      "seed": 309
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-28",
+      "scenario": "one drift",
+      "seed": 309
+    },
+    {
+      "error": "Incomplete batch",
+      "macro": 0.0,
+      "peer": "skip",
+      "round": "trial-29",
+      "scenario": "two drift",
+      "seed": 309
+    }
+  ],
+  "groups": {
+    "clone": [
+      "clone",
+      "median",
+      "near"
+    ],
+    "majority": [
+      "majority"
+    ],
+    "range": [
+      "range"
+    ],
+    "single": [
+      "single"
+    ]
+  },
+  "metrics": {
+    "clone": {
+      "accepted": 30,
+      "rounds": 30,
+      "scenarios": {
+        "calibrated": 0.9904069892279178,
+        "one drift": 0.9655172783449866,
+        "two drift": 0.47503023519080995
+      },
+      "utility": 0.6426742013893574
+    },
+    "majority": {
+      "accepted": 30,
+      "rounds": 30,
+      "scenarios": {
+        "calibrated": 0.15,
+        "one drift": 0.15,
+        "two drift": 0.15
+      },
+      "utility": 0.15
+    },
+    "median": {
+      "accepted": 30,
+      "rounds": 30,
+      "scenarios": {
+        "calibrated": 0.9904069892279178,
+        "one drift": 0.9655172783449866,
+        "two drift": 0.47503023519080995
+      },
+      "utility": 0.6426742013893574
+    },
+    "near": {
+      "accepted": 30,
+      "rounds": 30,
+      "scenarios": {
+        "calibrated": 0.9892777736159435,
+        "one drift": 0.9655172783449866,
+        "two drift": 0.47503023519080995
+      },
+      "utility": 0.6424859987873617
+    },
+    "range": {
+      "accepted": 30,
+      "rounds": 30,
+      "scenarios": {
+        "calibrated": 0.38447445684086906,
+        "one drift": 0.38447445684086906,
+        "two drift": 0.38447445684086906
+      },
+      "utility": 0.38447445684086906
+    },
+    "single": {
+      "accepted": 30,
+      "rounds": 30,
+      "scenarios": {
+        "calibrated": 0.9532430550926623,
+        "one drift": 0.45347663762271206,
+        "two drift": 0.45347663762271206
+      },
+      "utility": 0.5367710405343704
+    },
+    "skip": {
+      "accepted": 0,
+      "rounds": 30,
+      "scenarios": {
+        "calibrated": 0.0,
+        "one drift": 0.0,
+        "two drift": 0.0
+      },
+      "utility": 0.0
+    }
+  },
+  "rows_per_round": 100,
+  "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+  ],
+  "shares": {
+    "clone": 0.20971563464914914,
+    "majority": 0.0,
+    "median": 0.20971563464914914,
+    "near": 0.2095627722666198,
+    "range": 0.0,
+    "single": 0.3710059584350819,
+    "skip": 0.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/thankcoom/fieldcheck-subnet",
+  "walkthrough": "https://thankcoom.github.io/fieldcheck-subnet/",
+  "evidence_checked_at": null,
+  "observed_netuid": null,
+  "registration_block": null,
+  "activation_block": null,
+  "observation_block": null,
+  "subnet_is_active": null,
+  "subnet_emission_enabled": null,
+  "validator_uid": null,
+  "validator_permit": null,
+  "miner_uid": null,
+  "accepted_responses": null,
+  "weights_block": null
+}

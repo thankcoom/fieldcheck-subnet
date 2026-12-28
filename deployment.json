@@ -1,0 +1,9 @@
+{
+  "network": "offline",
+  "netuid": null,
+  "active": false,
+  "registration": null,
+  "validator": null,
+  "miner": null,
+  "weights": null
+}
